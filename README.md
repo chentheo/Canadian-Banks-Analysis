@@ -8,6 +8,8 @@ The analysis covers RBC, TD, CIBC, BMO, Scotiabank, and National Bank.
 # Dashboard 
 The main dashboard allows users to select a bank and fiscal year to see results, trends, and comparisons against rival banks.
 
+![Dashboard Preview](Dashboard.png)
+
 # Findings
 
 -- Profitability 
